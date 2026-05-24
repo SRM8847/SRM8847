@@ -1,12 +1,12 @@
 # Hi 👋 I'm Soumya Ranjan Mohanty:
 
-🔐 Exploring Cloud Security and Penetration Testing with real world scenarios
+🔐 Exploring Cloud Security and Blue Teaming with real world scenarios
 
 🚀 Learning DevSecOps (containers, IaC, CI/CD pipelines)
 
 🏗️ Building and securing cloud-based systems
 
-🤖 Exploring AI and System Design for improving Cloud Native Security
+🤖 Exploring AI and System Design for improving security automations in Cloud Native environments. 
 
 
 ⚡ Fun fact:
