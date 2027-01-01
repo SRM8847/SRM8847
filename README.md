@@ -1,65 +1,56 @@
-# Hi 👋 I'm Soumya Ranjan Mohanty:
-
-🔐 Exploring Cloud Security and Blue Teaming with real world scenarios
-
-🚀 Learning DevSecOps (containers, IaC, CI/CD pipelines)
-
-🏗️ Building and securing cloud-based systems
-
-🤖 Exploring AI and System Design for improving security automations in Cloud Native environments. 
-
-
-⚡ Fun fact:
-I enjoy breaking and securing systems to understand how they really work
-
-
-
----
-
-# 💻 Tech Stack:
+<h1 align="center">Soumya Ranjan Mohanty</h1>
 
 <p align="center">
-<img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white"/>
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-<img src="https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white"/>
-<img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white"/>
-<img src="https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white"/>
-<img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white"/>
-<img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white"/>
+  <strong>Cloud &amp; DevOps · Cybersecurity · AI Engineering</strong>
 </p>
-
----
-
-
-## 🔥 Streak Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SRM8847&theme=tokyonight"/>
+  AWS Certified Solutions Architect – Associate | B.Tech CSE '27
 </p>
-
----
-
-## 🏆 Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SRM8847&theme=onestar&no-frame=true&row=1&column=6"/>
+  <a href="https://www.linkedin.com/in/soumyamohantyy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-FF9900?style=flat-square" alt="AWS Certified Solutions Architect – Associate">
 </p>
 
+## About me
 
----
+I build and secure cloud-native systems, automate infrastructure, and develop security controls for AI applications. I enjoy understanding how systems work behind the scenes — from infrastructure and application deployment to threat detection and AI agent security.
 
-## 🌐 Socials:
-<p align="center">
-  <a href="https://www.linkedin.com/in/soumyamohantyy">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+- **Cloud & DevOps:** Infrastructure as Code, container orchestration, CI/CD and cloud architecture.
+- **Cybersecurity:** Cloud security, blue teaming, detection engineering and security monitoring.
+- **AI Engineering:** Agentic AI, LLM applications, AI infrastructure and runtime security.
+
+## Featured projects
+
+| Project | What I built |
+| :--- | :--- |
+| [**AgentShield**](https://github.com/SRM8847/AgentShield) | AI agent security gateway with JWT authentication, OPA authorization, prompt-injection screening and human approval for sensitive operations. |
+| [**HoneyCloud**](https://github.com/SRM8847/HoneyCloud-AWS) | AWS-native deception and threat detection framework using canary resources, CloudTrail, EventBridge, Lambda and automated alerting. |
+| [**SentryForge**](https://github.com/SRM8847/SentryForge) | Detection engineering pipeline that converts Sigma-style rules into Wazuh rules, validates them against captured telemetry and automates deployment. |
+| [**CloudTrio**](https://github.com/SRM8847/CloudTrio-3-tier-app-on-EKS-via-Terraform) | Three-tier application deployed on Amazon EKS with modular Terraform infrastructure, load balancing and private RDS PostgreSQL. |
+| [**Agentic Guardrails**](https://github.com/SRM8847/Agentic-Guardrails) | Stateful policy enforcement for AI tool calls using OPA, session-aware risk tracking and scoped AWS credentials. |
+| [**S3 KMS Envelope Encryption**](https://github.com/SRM8847/aws-s3-kms-envelope-encryption) | AWS data security architecture with enforced encryption, IAM and KMS access controls, separation of duties and CloudTrail auditing. |
+
+## Technical toolkit
+
+| Domain | Technologies |
+| :--- | :--- |
+| Cloud & Infrastructure | AWS (EC2, VPC, S3, IAM, Lambda, ECS, EKS, RDS), Terraform |
+| DevOps & Automation | Docker, Kubernetes, Jenkins, GitHub Actions, Git, Linux |
+| Security & Detection | Wazuh, Sigma, MITRE ATT&CK, GuardDuty, IAM, KMS, OPA |
+| AI & LLM Applications | LangChain, LangGraph, RAG, Ollama, Hugging Face, AI guardrails |
+| Observability | CloudWatch, CloudTrail, Prometheus, Grafana, ELK |
+| Programming & Data | Python, Bash, SQL, FastAPI, PostgreSQL |
+
+## Currently exploring
+
+- Secure AI agents and production-oriented AI infrastructure.
+- Cloud-native observability and security automation.
+- Reliable deployment, least-privilege access and policy-as-code.
+
+## Connect
+
+I'm open to entry-level engineering roles and internships in Cloud, DevOps, Cybersecurity and AI Engineering.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/soumyamohantyy)
